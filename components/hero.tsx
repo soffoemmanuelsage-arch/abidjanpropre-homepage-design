@@ -18,10 +18,17 @@ export function Hero() {
             teams respond faster. Every report builds a cleaner, healthier Abidjan.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Button size="lg" className="gap-2">
-              <Camera className="h-5 w-5" aria-hidden="true" />
-              Report Waste
-            </Button>
+            <Button
+              size="lg"
+              className="gap-2"
+              nativeButton={false}
+              render={
+                <a href="/report">
+                  <Camera className="h-5 w-5" aria-hidden="true" />
+                  Report Waste
+                </a>
+              }
+            />
             <Button size="lg" variant="outline" className="gap-2">
               <MapPin className="h-5 w-5" aria-hidden="true" />
               View Map

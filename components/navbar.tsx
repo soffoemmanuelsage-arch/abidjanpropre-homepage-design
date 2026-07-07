@@ -38,7 +38,7 @@ export function Navbar() {
         </div>
 
         <div className="hidden md:block">
-          <Button>Report Waste</Button>
+          <Button nativeButton={false} render={<a href="/report">Report Waste</a>} />
         </div>
 
         <button
@@ -65,7 +65,11 @@ export function Navbar() {
                 {link.label}
               </a>
             ))}
-            <Button className="mt-2 w-full">Report Waste</Button>
+            <Button
+              className="mt-2 w-full"
+              nativeButton={false}
+              render={<a href="/report">Report Waste</a>}
+            />
           </div>
         </div>
       )}
